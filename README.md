@@ -1,53 +1,59 @@
-<p align="left">
-</p>
+<div align="center">
 
-###
+[//]: Header
+![][header_wave]
 
-<h1 align="left">Stats</h1>
+[//]: Content
 
-###
+![][presentation]
 
-<div align="left">
-  <img 
-    src="https://github-readme-stats.vercel.app/api/top-langs?username=isakawecki&locale=en&hide_title=false&layout=compact&card_width=360&langs_count=5&theme=dracula&hide_border=false"
-    height="140"
-    alt="languages graph"
-  />
+| ![][card_stats] | ![][card_langs] |
+| :-------------- | :-------------- |
+
+| ![][card_commit] |
+| :--------------- |
+
+
+
+<br/>
+
+![][badge_knowledges]
+
+<br/>
+
+[![][badge_gmail]](mailto:isakawecki@gmail.com)
+[![][badge_linkedin]](https://www.linkedin.com/in/isabella-kawecki/)
+
+[//]: Footer
+
+>  © 2026 Isabella Kawecki
+
+![][footer_wave]
+
 </div>
 
-###
+[//]: Links
 
-<div align="left">
-  <img src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" height="40" alt="react logo" />
-  <img width="12" />
-  <img src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" height="40" alt="css logo" />
-  <img width="12" />
-  <img src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" height="40" alt="html logo" />
-  <img width="12" />
-  <img src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" height="40" alt="javascript logo" />
-  <img width="12" />
-  <img src="https://profilinator.rishav.dev/skills-assets/microsoft_azure-icon.svg" height="40" alt="azure logo" />
-  <img width="12" />
-  <img src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" height="40" alt="git logo" />
-  <img width="12" />
-  <img src="https://profilinator.rishav.dev/skills-assets/java-original-wordmark.svg" height="40" alt="java logo" />
-  <img width="12" />
-  <img src="https://profilinator.rishav.dev/skills-assets/springio-icon.svg" height="40" alt="spring logo" />
-  <img width="12" />
-  <img src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" height="40" alt="mysql logo" />
-</div>
+<!-- Layout-->
 
-###
+[header_wave]: https://capsule-render.vercel.app/api?type=waving&height=200&color=FFD1DC&section=header
+[footer_wave]: https://capsule-render.vercel.app/api?type=waving&height=100&color=FFD1DC&section=footer
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/isakawecki/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo" />
-  </a>
-  <a href="mailto:isakawecki@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo" />
-  </a>
-</div>
+<!-- Badges -->
 
-###
+[badge_gmail]: https://img.shields.io/badge/GMAIL-FFE4EC?style=for-the-badge&logo=gmail&logoColor=E75480
+[badge_linkedin]: https://img.shields.io/badge/LINKEDIN-FFE4EC?style=for-the-badge&logo=linkedin&logoColor=E75480
 
-<br clear="both">
+<!-- Skills -->
+
+[badge_knowledges]: https://skillicons.dev/icons?i=html,css,js,react,java,spring,mysql,git,azure&theme=light
+
+<!-- Cards  -->
+
+[card_stats]: https://github-profile-summary-cards.vercel.app/api/cards/stats?username=isakawecki&theme=default
+[card_langs]: https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=isakawecki&theme=default
+[card_commit]: https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=isakawecki&theme=default
+
+<!-- Typing text -->
+
+[presentation]: https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&size=34&duration=1500&pause=600&color=E75480&center=true&vCenter=true&width=600&lines=Isabella+Kawecki;Bem-vindo+ao+meu+GitHub!
