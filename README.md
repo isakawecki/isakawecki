@@ -22,7 +22,7 @@
 <br/>
 
 [![][badge_gmail]](mailto:isakawecki@gmail.com)
-[![][badge_linkedin]](https://www.linkedin.com/in/isabella-kawecki/)
+[![][badge_linkedin]](https://www.linkedin.com/in/isabellakawecki)
 
 [//]: Footer
 
